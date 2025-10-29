@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>signin</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    background:rgb(182, 109, 82);
+    margin:150px;
+    padding: 40px;
+  }
+  
+  .card-container {
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+
+  .card {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 300px;
+  }
+
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  }
+
+  .card img {
+    width: 100px;
+    height: 90px;
+    object-fit: cover;
+    align-items: center;
+  }
+
+  .card-content {
+    padding: 16px;
+  }
+
+  .card h3 {
+    margin: 0 0 8px;
+    color: #006341;
+  }
+
+  .card p {
+    color: #555;
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+  }
+
+ 
+</style>
+       
+
+</head>
+<body>
+  
+    <!-- <h2>SIGN IN</h2> -->
+<div class="card-container">
+  <div class="card">
+    <img src="members.jpg" alt="Construction">
+    <div class="card-content">
+      <h3>MEMBERS</h3>
+      <p>A member of a not-for-profit organisation is someone who has satisfied the requirements of formal membership of the organisation.</p>
+      <!-- <button>Read More</button> -->
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="subscriptions.jpg" alt="Subscriptions">
+    <div class="card-content">
+      <h3>SUBSCRIPTIONS</h3>
+      <p>A subscription is a payment for regular access to a product or service, or membership in an organization, over a set period of time</p>
+      <!-- <button>Read More</button> -->
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="services.jpg" alt="Services">
+    <div class="card-content">
+      <h3>SERVICES</h3>
+      <p>A subscription is a payment for regular access to a product or service, or membership in an organization, over a set period of time</p>
+      <!-- <button>Read More</button> -->
+    </div>
+  </div>
+</div>
+
+    
+</body>
+</html>

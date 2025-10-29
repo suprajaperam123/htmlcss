@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SUBSCRIPTIONS</title>
+<style>
+
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, sans-serif; margin: 0; }
+  header { background: #87aade; color: white; padding: 1rem; text-align: center; }
+
+  .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    text-align: center;
+  }
+
+  .card img
+   { width: 100%; height: 180px; object-fit: cover;
+ }
+  .card h3 { margin: .5rem 0; }
+  .card p { padding: 0 1rem 1rem; color: #555; }
+
+  footer { background: #f8f9fa; text-align: center; padding: 1rem; font-size: .9rem; }
+</style>
+</head>
+<body>
+<header><h1>SUBSCRIPTIONS</h1></header>
+
+<div class="container">
+  <div class="card">
+    <img src="python.jpg" alt="Nature 1">
+    <h3>PYTHON</h3><p>BACK-END</p>
+  </div>
+  <div class="card">
+    <img src="sql.jpg" alt="Nature 2">
+    <h3>SQL</h3><p>BACK-END</p>
+  </div>
+  <div class="card">
+    <img src="web.jpg" alt="Nature 3">
+    <h3>WEB DEVELOPMENT</h3><p>FRONT-END</p>
+  </div>
+</div>
+
+
+</body>
+</html>

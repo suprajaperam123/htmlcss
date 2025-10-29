@@ -1,0 +1,195 @@
+
+   *{
+    margin: 0;
+    padding:0;
+
+    }
+
+    body{
+        background-color:black;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .header{
+        height: 40px;
+        display:flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 30px;
+        background-color:#54315e;
+       
+        
+    }
+
+    .image{
+        align-items: center;
+       
+        
+    
+    }
+    .header-logo{
+        height:90px;
+        width: 90px;
+        transition:transform all 0.3 ease;
+    }
+    .header-logo:hover{
+        transform: scale(1.05);
+    }
+    .nav-menu{
+        display: flex;
+        gap:100px;
+        list-style: none;
+        /* text-decoration: none; */
+        
+    }
+    .nav-menu a{
+        text-decoration: none;
+        color:orangered;
+        font-weight:600;
+        font-size:30px;
+        transform: all 0.5s ease;
+    }
+    .nav-menu a:hover{
+        color:rgb(148, 2, 126);
+        transform: translateY(-30px);
+    }
+
+    .contact a{
+        text-decoration:none ;
+    }
+   .contact .btn{
+    background-color:#ab8db3;
+    font-size: 30px;
+    font-weight: lighter;
+    border-radius:10px;
+
+   }
+
+   .contact .btn:hover{
+        background:linear-gradient(120deg,#a608d2);
+        transform:translateX(-30px);
+        box-shadow:5px 10px 5px rgba();
+       
+
+    }
+     .hero-container {
+            position:relative;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .background {
+            position:absolute;
+            top:0;
+            left:0;
+            width: 100%;
+            height: 100%;
+            background: url('clip7.jpg') center/cover no-repeat;
+            animation: fadeInOut 6s ease-in-out infinite;
+            z-index: 1;
+
+            
+
+        }
+
+        @keyframes fadeInOut{
+            0%, 100% { opacity:0.7; }
+            50% { opacity: 1; }
+        }
+
+        .content-overlay{
+            position:relative;
+            z-index:2;
+            text-align: center;
+            color:black;
+            max-width: 100%;
+            padding: 50px;
+        }
+
+        .text-sequence{
+            position: relative;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .text-item{
+            position:fixed;
+            opacity:0;
+            transform: translateY(30px);
+            animation: textSequence 9s infinite;
+            width:100%;
+            color:burlywood;
+
+        }
+
+        .text-item:nth-child(1){
+            animation-delay: 0s;
+        }
+
+        .text-item:nth-child(2){
+            animation-delay: 3s;
+        }
+
+        .text-item:nth-child(3){
+            animation-delay: 6s;
+        }
+
+        @keyframes textSequence{
+            0%,22%{
+                opacity: 0;
+                transform: translateY(30px) scale(0.8);
+            }
+            33%,55%{
+                opacity: 1;
+                transform: translateY(20px) scale(1);
+            }
+            66%,100%{
+                opacity: 0;
+                transform: translateY(20px) scale(0.9);
+            }
+
+
+        }
+
+        .main-title{
+            font-size: 2.5rem;
+            font-weight: 900;
+            letter-spacing: 0.1em;
+            margin-bottom: 1rem;
+            text-shadow: 2px 3px 3px rgb(4, 4, 109);
+            line-height: 1.0;
+            
+        }
+
+        .highlight{
+            color:#2564ebd4;
+            text-shadow: 2px 2px 3px rgba(0,0,0.9);
+
+        }
+
+        .subtitle{
+            font-size: 2.5rem;
+            font-weight: 700;
+            letter-spacing: 0.10em;
+            margin-top: 1rem;
+            text-shadow: 2px 2px 3px rgba(0,0,0.8);
+            
+        }
+
+        .hero-container::before{
+            content:'';
+            position: absolute;
+            top:0;
+
+        }
+       
+  
+
+
+        
